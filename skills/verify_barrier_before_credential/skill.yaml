@@ -1,0 +1,5 @@
+name: verify_barrier_before_credential
+title: Verify the login barrier before collecting a credential
+description: Check in the live browser whether a service actually needs a login before asking the user for a credential, when setting up a connector.
+category: Learning and customization
+include_in_prompt: false

@@ -1,0 +1,5 @@
+name: check_account_before_preserving_service
+title: Check the account before preserving a service
+description: Check what account and credential a local service uses before restarting it or making it start automatically, and keep a cookie based route off the main account.
+category: Privacy
+include_in_prompt: false

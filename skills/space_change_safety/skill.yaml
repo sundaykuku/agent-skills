@@ -1,0 +1,5 @@
+name: space_change_safety
+title: Change Spaces safely
+description: Merge, rebuild, retire, or refresh Muse Spaces without losing originals, user state, or linked automation, and use it before deleting or replacing a Space.
+category: Creation
+include_in_prompt: true

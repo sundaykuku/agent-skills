@@ -1,0 +1,5 @@
+name: verify_source_before_reporting
+title: Verify the source before you report a finding
+description: Verify the exact file, account, or project identity and the captured evidence before reporting a number, a billing finding, or a cause.
+category: Work and knowledge
+include_in_prompt: false

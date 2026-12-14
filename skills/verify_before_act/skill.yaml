@@ -1,0 +1,5 @@
+name: verify_before_act
+title: Verify before you act or report
+description: Verify the live login barrier, the exact source, the current state behind a time varying fact, the account and credential behind a service, and that a dispatched or scheduled report holds the deliverable itself before collecting a credential, restarting a service, or reporting availability, a number, a cause, or a finished list or digest.
+category: Work and knowledge
+include_in_prompt: false
